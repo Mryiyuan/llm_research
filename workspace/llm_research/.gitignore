@@ -1,0 +1,45 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build and logs
+build/
+dist/
+*.egg-info/
+*.log
+
+# Docker
+Dockerfile
+.dockerignore
+
+# Other
+.cache/
+.temp/
+temp/
